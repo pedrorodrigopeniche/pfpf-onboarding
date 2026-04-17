@@ -1,36 +1,95 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PFPF — Personal Football Memory
 
-## Getting Started
+> We watch many football matches, but remember very little.
 
-First, run the development server:
+PFPF is a mobile-first prototype that turns matches into **personal memories**, not just scores.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌐 Live Product
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+👉 https://world-cup-onboarding.vercel.app
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🧠 Core Insight
 
-To learn more about Next.js, take a look at the following resources:
+Logging matches is not a natural behavior.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Most products assume users already care.  
+We believe:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+> If users don’t feel something, they won’t log anything.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## ⚙️ What We Built
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+We explored **two onboarding strategies**:
+
+### 1. Simple Onboarding
+- Fast
+- Low friction
+- Under ~45 seconds
+- Immediate match logging
+
+👉 Optimized for speed
+
+---
+
+### 2. Complex Onboarding
+- Game-like experience
+- Under ~90 seconds
+- Memory challenge
+- Personalized result
+
+👉 Optimized for emotional engagement
+
+---
+
+## 🔥 Key Mechanic
+
+A **memory challenge** that reveals how much users actually forget.
+
+This creates:
+- curiosity
+- tension
+- motivation to start logging matches
+
+---
+
+## 📱 What Makes This Different
+
+Most sports apps focus on:
+- scores
+- stats
+
+PFPF focuses on:
+- where you were
+- who you were with
+- how it felt
+
+👉 Turning matches into **memories**
+
+---
+
+## 🛠 Tech
+
+- Next.js
+- TypeScript
+- Tailwind
+- Local state (no backend)
+
+---
+
+## 🚀 Next Steps
+
+- Test both onboarding flows
+- Measure behavior
+- Explore hybrid onboarding
+
+---
+
+## 👤 Author
+
+Pedro Peniche
